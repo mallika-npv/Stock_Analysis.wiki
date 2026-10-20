@@ -6,6 +6,7 @@ The analysis will be performed on Nifty Sensex SIP Stocks. The extent to which t
 ## NIFTY 50 Descriptive Analysis
 - describe the market trends over 6+ years 
 - requires domain knowledge on understanding the market trends 
+
 TODO:
 - acquire domain knowledge to understand, decipher and decide the next analysis
 
